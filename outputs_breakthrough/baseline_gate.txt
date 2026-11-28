@@ -1,0 +1,222 @@
+======================================================================
+outputs_breakthrough/baselines/S3_90.json : [[90,3,14/3]] S3 witness, aligned CCZ (expect REJECTED)
+  [block0] (i) HX.HZ^T = 0 : True
+  [block0] (ii) n=90 rank HX=24 rank HZ=63 k=3
+  [block0] (iii) w_X=8 (claimed None), w_Z=6, #X rows=24
+  [block0] (iv) exhaustive: Z-logical of weight < 4: weight 3 ; X-logical of weight < 4: NONE
+  [block0]      exact d_Z = 3
+  [block0]      d_X >= 7 (exhaustive)
+  [block0] (v) (S,V) indecomposable (not a direct sum): False
+  [block1] (i) HX.HZ^T = 0 : True
+  [block1] (ii) n=90 rank HX=24 rank HZ=63 k=3
+  [block1] (iii) w_X=8 (claimed None), w_Z=6, #X rows=24
+  [block1] (iv) exhaustive: Z-logical of weight < 4: weight 3 ; X-logical of weight < 4: NONE
+  [block1]      exact d_Z = 3
+  [block1]      d_X >= 7 (exhaustive)
+  [block1] (v) (S,V) indecomposable (not a direct sum): False
+  [block2] (i) HX.HZ^T = 0 : True
+  [block2] (ii) n=90 rank HX=24 rank HZ=63 k=3
+  [block2] (iii) w_X=8 (claimed None), w_Z=6, #X rows=24
+  [block2] (iv) exhaustive: Z-logical of weight < 4: weight 3 ; X-logical of weight < 4: NONE
+  [block2]      exact d_Z = 3
+  [block2]      d_X >= 7 (exhaustive)
+  [block2] (v) (S,V) indecomposable (not a direct sum): False
+  [ccz] (iii) max w_X over blocks = 8 (claimed 8)
+  [ccz] (vi-a) exact preservation (trilinear form vanishes on S x V x V and cyclic): True
+  [ccz] (vi-b) logical CCZ terms (i,j,l) with tau(L0_i,L1_j,L2_l)=1: 3, first [(0, 0, 0), (1, 1, 1), (2, 2, 2)]
+  VERDICT: REJECTED
+======================================================================
+outputs_breakthrough/baselines/color18.json : 6.6.6 colour code [[18,4,4]], signed transversal S
+  [block] (i) HX.HZ^T = 0 : True
+  [block] (ii) n=18 rank HX=7 rank HZ=7 k=4
+  [block] (iii) w_X=6 (claimed 6), w_Z=6, #X rows=9
+  [block] (iv) exhaustive: Z-logical of weight < 4: NONE ; X-logical of weight < 4: NONE
+  [block]      exact d_Z = 4
+  [block]      exact d_X = 4
+  [block] (v) (S,V) indecomposable (not a direct sum): True
+  [gate] (vi-a) exact coset-constancy of phase (algebraic): True ; brute force: True
+  [gate] (vi-b) logical phase polynomial (nonzero Moebius coeffs mod 8, first 12): [((0, 3), 4), ((1, 2), 4), ((1, 3), 4)]
+  [gate] (vi-b) non-Clifford witnesses (order-1 odd / order-2 not 0 mod 4 / order-3 nonzero): []
+  [gate] (vi-b) non-Pauli witnesses (order-1 not 0 mod 4 / order-2 or 3 nonzero): [((0, 3), 4), ((1, 2), 4), ((1, 3), 4)]
+  VERDICT: CERTIFIED
+======================================================================
+outputs_breakthrough/baselines/rm15_ccz_d3.json : 3 x [[15,1,3]] aligned CCZ, d_min=3 (positive control)
+  [block0] (i) HX.HZ^T = 0 : True
+  [block0] (ii) n=15 rank HX=4 rank HZ=10 k=1
+  [block0] (iii) w_X=8 (claimed None), w_Z=4, #X rows=4
+  [block0] (iv) exhaustive: Z-logical of weight < 3: NONE ; X-logical of weight < 3: NONE
+  [block0]      exact d_Z = 3
+  [block0]      exact d_X = 7 (enumeration)
+  [block0] (v) (S,V) indecomposable (not a direct sum): True
+  [block1] (i) HX.HZ^T = 0 : True
+  [block1] (ii) n=15 rank HX=4 rank HZ=10 k=1
+  [block1] (iii) w_X=8 (claimed None), w_Z=4, #X rows=4
+  [block1] (iv) exhaustive: Z-logical of weight < 3: NONE ; X-logical of weight < 3: NONE
+  [block1]      exact d_Z = 3
+  [block1]      exact d_X = 7 (enumeration)
+  [block1] (v) (S,V) indecomposable (not a direct sum): True
+  [block2] (i) HX.HZ^T = 0 : True
+  [block2] (ii) n=15 rank HX=4 rank HZ=10 k=1
+  [block2] (iii) w_X=8 (claimed None), w_Z=4, #X rows=4
+  [block2] (iv) exhaustive: Z-logical of weight < 3: NONE ; X-logical of weight < 3: NONE
+  [block2]      exact d_Z = 3
+  [block2]      exact d_X = 7 (enumeration)
+  [block2] (v) (S,V) indecomposable (not a direct sum): True
+  [ccz] (iii) max w_X over blocks = 8 (claimed 8)
+  [ccz] (vi-a) exact preservation (trilinear form vanishes on S x V x V and cyclic): True
+  [ccz] (vi-b) logical CCZ terms (i,j,l) with tau(L0_i,L1_j,L2_l)=1: 1, first [(0, 0, 0)]
+  VERDICT: CERTIFIED
+======================================================================
+outputs_breakthrough/baselines/rm15_d3.json : [[15,1,3]] quantum RM, transversal T, d_min=3
+  [block] (i) HX.HZ^T = 0 : True
+  [block] (ii) n=15 rank HX=4 rank HZ=10 k=1
+  [block] (iii) w_X=8 (claimed 8), w_Z=4, #X rows=4
+  [block] (iv) exhaustive: Z-logical of weight < 3: NONE ; X-logical of weight < 3: NONE
+  [block]      exact d_Z = 3
+  [block]      exact d_X = 7 (enumeration)
+  [block] (v) (S,V) indecomposable (not a direct sum): True
+  [gate] (vi-a) exact coset-constancy of phase (algebraic): True ; brute force: True
+  [gate] (vi-b) logical phase polynomial (nonzero Moebius coeffs mod 8, first 12): [((0,), 7)]
+  [gate] (vi-b) non-Clifford witnesses (order-1 odd / order-2 not 0 mod 4 / order-3 nonzero): [((0,), 7)]
+  [gate] (vi-b) non-Pauli witnesses (order-1 not 0 mod 4 / order-2 or 3 nonzero): [((0,), 7)]
+  VERDICT: CERTIFIED
+======================================================================
+outputs_breakthrough/baselines/rm15_d4.json : [[15,1,3]] at d_min=4 (expect REJECTED: d_Z=3)
+  [block] (i) HX.HZ^T = 0 : True
+  [block] (ii) n=15 rank HX=4 rank HZ=10 k=1
+  [block] (iii) w_X=8 (claimed 8), w_Z=4, #X rows=4
+  [block] (iv) exhaustive: Z-logical of weight < 4: weight 3 ; X-logical of weight < 4: NONE
+  [block]      exact d_Z = 3
+  [block]      exact d_X = 7 (enumeration)
+  [block] (v) (S,V) indecomposable (not a direct sum): True
+  [gate] (vi-a) exact coset-constancy of phase (algebraic): True ; brute force: True
+  [gate] (vi-b) logical phase polynomial (nonzero Moebius coeffs mod 8, first 12): [((0,), 7)]
+  [gate] (vi-b) non-Clifford witnesses (order-1 odd / order-2 not 0 mod 4 / order-3 nonzero): [((0,), 7)]
+  [gate] (vi-b) non-Pauli witnesses (order-1 not 0 mod 4 / order-2 or 3 nonzero): [((0,), 7)]
+  VERDICT: REJECTED
+======================================================================
+outputs_breakthrough/baselines/steane7.json : Steane [[7,1,3]] (d=3 control; expect REJECTED)
+  [block] (i) HX.HZ^T = 0 : True
+  [block] (ii) n=7 rank HX=3 rank HZ=3 k=1
+  [block] (iii) w_X=4 (claimed 4), w_Z=4, #X rows=3
+  [block] (iv) exhaustive: Z-logical of weight < 4: weight 3 ; X-logical of weight < 4: weight 3
+  [block]      exact d_Z = 3
+  [block]      exact d_X = 3
+  [block] (v) (S,V) indecomposable (not a direct sum): True
+  [gate] (vi-a) exact coset-constancy of phase (algebraic): True ; brute force: True
+  [gate] (vi-b) logical phase polynomial (nonzero Moebius coeffs mod 8, first 12): [((0,), 6)]
+  [gate] (vi-b) non-Clifford witnesses (order-1 odd / order-2 not 0 mod 4 / order-3 nonzero): []
+  [gate] (vi-b) non-Pauli witnesses (order-1 not 0 mod 4 / order-2 or 3 nonzero): [((0,), 6)]
+  VERDICT: REJECTED
+======================================================================
+outputs_breakthrough/baselines/steane7_d3.json : Steane [[7,1,3]] transversal S at d_min=3
+  [block] (i) HX.HZ^T = 0 : True
+  [block] (ii) n=7 rank HX=3 rank HZ=3 k=1
+  [block] (iii) w_X=4 (claimed 4), w_Z=4, #X rows=3
+  [block] (iv) exhaustive: Z-logical of weight < 3: NONE ; X-logical of weight < 3: NONE
+  [block]      exact d_Z = 3
+  [block]      exact d_X = 3
+  [block] (v) (S,V) indecomposable (not a direct sum): True
+  [gate] (vi-a) exact coset-constancy of phase (algebraic): True ; brute force: True
+  [gate] (vi-b) logical phase polynomial (nonzero Moebius coeffs mod 8, first 12): [((0,), 2)]
+  [gate] (vi-b) non-Clifford witnesses (order-1 odd / order-2 not 0 mod 4 / order-3 nonzero): []
+  [gate] (vi-b) non-Pauli witnesses (order-1 not 0 mod 4 / order-2 or 3 nonzero): [((0,), 2)]
+  VERDICT: CERTIFIED
+======================================================================
+outputs_breakthrough/baselines/wjs_1.json : WJS index 1 (published d_Z=4), T^n with physical diagonal Clifford correction (S powers + CZ)
+  [block] (i) HX.HZ^T = 0 : True
+  [block] (ii) n=52 rank HX=9 rank HZ=42 k=1
+  [block] (iii) w_X=26 (claimed 26), w_Z=9, #X rows=9
+  [block] (iv) exhaustive: Z-logical of weight < 4: NONE ; X-logical of weight < 4: NONE
+  [block]      exact d_Z = 4
+  [block]      exact d_X = 17 (enumeration)
+  [block] (v) (S,V) indecomposable (not a direct sum): True
+  [gate] (vi-a) exact coset-constancy of phase (algebraic): True ; brute force: True
+  [gate] (vi-b) logical phase polynomial (nonzero Moebius coeffs mod 8, first 12): [((0,), 1)]
+  [gate] (vi-b) non-Clifford witnesses (order-1 odd / order-2 not 0 mod 4 / order-3 nonzero): [((0,), 1)]
+  [gate] (vi-b) non-Pauli witnesses (order-1 not 0 mod 4 / order-2 or 3 nonzero): [((0,), 1)]
+  VERDICT: CERTIFIED
+======================================================================
+outputs_breakthrough/baselines/wjs_17.json : WJS index 17 (published d_Z=4), T^n with physical diagonal Clifford correction (S powers + CZ)
+  [block] (i) HX.HZ^T = 0 : True
+  [block] (ii) n=48 rank HX=7 rank HZ=38 k=3
+  [block] (iii) w_X=24 (claimed 24), w_Z=10, #X rows=7
+  [block] (iv) exhaustive: Z-logical of weight < 4: NONE ; X-logical of weight < 4: NONE
+  [block]      exact d_Z = 4
+  [block]      exact d_X = 16 (enumeration)
+  [block] (v) (S,V) indecomposable (not a direct sum): True
+  [gate] (vi-a) exact coset-constancy of phase (algebraic): True ; brute force: True
+  [gate] (vi-b) logical phase polynomial (nonzero Moebius coeffs mod 8, first 12): [((0, 1, 2), 4), ((1,), 6), ((2,), 2)]
+  [gate] (vi-b) non-Clifford witnesses (order-1 odd / order-2 not 0 mod 4 / order-3 nonzero): [((0, 1, 2), 4)]
+  [gate] (vi-b) non-Pauli witnesses (order-1 not 0 mod 4 / order-2 or 3 nonzero): [((1,), 6), ((2,), 2), ((0, 1, 2), 4)]
+  VERDICT: CERTIFIED
+======================================================================
+outputs_breakthrough/baselines/wjs_2.json : WJS index 2 (published d_Z=4), T^n
+  [block] (i) HX.HZ^T = 0 : True
+  [block] (ii) n=48 rank HX=10 rank HZ=37 k=1
+  [block] (iii) w_X=24 (claimed 24), w_Z=9, #X rows=10
+  [block] (iv) exhaustive: Z-logical of weight < 4: NONE ; X-logical of weight < 4: NONE
+  [block]      exact d_Z = 4
+  [block]      exact d_X = 17 (enumeration)
+  [block] (v) (S,V) indecomposable (not a direct sum): True
+  [gate] (vi-a) exact coset-constancy of phase (algebraic): True ; brute force: True
+  [gate] (vi-b) logical phase polynomial (nonzero Moebius coeffs mod 8, first 12): [((0,), 1)]
+  [gate] (vi-b) non-Clifford witnesses (order-1 odd / order-2 not 0 mod 4 / order-3 nonzero): [((0,), 1)]
+  [gate] (vi-b) non-Pauli witnesses (order-1 not 0 mod 4 / order-2 or 3 nonzero): [((0,), 1)]
+  VERDICT: CERTIFIED
+======================================================================
+outputs_breakthrough/baselines/wjs_3.json : WJS index 3 (published d_Z=5), T^n with physical diagonal Clifford correction (S powers + CZ)
+  [block] (i) HX.HZ^T = 0 : True
+  [block] (ii) n=53 rank HX=10 rank HZ=42 k=1
+  [block] (iii) w_X=26 (claimed 26), w_Z=10, #X rows=10
+  [block] (iv) exhaustive: Z-logical of weight < 4: NONE ; X-logical of weight < 4: NONE
+  [block]      exact d_Z = 5
+  [block]      exact d_X = 17 (enumeration)
+  [block] (v) (S,V) indecomposable (not a direct sum): True
+  [gate] (vi-a) exact coset-constancy of phase (algebraic): True ; brute force: True
+  [gate] (vi-b) logical phase polynomial (nonzero Moebius coeffs mod 8, first 12): [((0,), 1)]
+  [gate] (vi-b) non-Clifford witnesses (order-1 odd / order-2 not 0 mod 4 / order-3 nonzero): [((0,), 1)]
+  [gate] (vi-b) non-Pauli witnesses (order-1 not 0 mod 4 / order-2 or 3 nonzero): [((0,), 1)]
+  VERDICT: CERTIFIED
+======================================================================
+outputs_breakthrough/baselines/wjs_4.json : WJS index 4 (published d_Z=5), T^n
+  [block] (i) HX.HZ^T = 0 : True
+  [block] (ii) n=49 rank HX=11 rank HZ=37 k=1
+  [block] (iii) w_X=24 (claimed 24), w_Z=10, #X rows=11
+  [block] (iv) exhaustive: Z-logical of weight < 4: NONE ; X-logical of weight < 4: NONE
+  [block]      exact d_Z = 5
+  [block]      exact d_X = 17 (enumeration)
+  [block] (v) (S,V) indecomposable (not a direct sum): True
+  [gate] (vi-a) exact coset-constancy of phase (algebraic): True ; brute force: True
+  [gate] (vi-b) logical phase polynomial (nonzero Moebius coeffs mod 8, first 12): [((0,), 1)]
+  [gate] (vi-b) non-Clifford witnesses (order-1 odd / order-2 not 0 mod 4 / order-3 nonzero): [((0,), 1)]
+  [gate] (vi-b) non-Pauli witnesses (order-1 not 0 mod 4 / order-2 or 3 nonzero): [((0,), 1)]
+  VERDICT: CERTIFIED
+======================================================================
+outputs_breakthrough/baselines/wjs_47.json : WJS index 47 (published d_Z=4), T^n with physical diagonal Clifford correction (S powers + CZ)
+  [block] (i) HX.HZ^T = 0 : True
+  [block] (ii) n=48 rank HX=7 rank HZ=36 k=5
+  [block] (iii) w_X=24 (claimed 24), w_Z=10, #X rows=7
+  [block] (iv) exhaustive: Z-logical of weight < 4: NONE ; X-logical of weight < 4: NONE
+  [block]      exact d_Z = 4
+  [block]      exact d_X = 16 (enumeration)
+  [block] (v) (S,V) indecomposable (not a direct sum): True
+  [gate] (vi-a) exact coset-constancy of phase (algebraic): True ; brute force: True
+  [gate] (vi-b) logical phase polynomial (nonzero Moebius coeffs mod 8, first 12): [((0,), 4), ((0, 1), 4), ((0, 2, 4), 4), ((0, 3), 4), ((0, 3, 4), 4), ((1,), 4), ((1, 2, 4), 4), ((2,), 4), ((2, 3), 4), ((2, 4), 4), ((3,), 4), ((4,), 4)]
+  [gate] (vi-b) non-Clifford witnesses (order-1 odd / order-2 not 0 mod 4 / order-3 nonzero): [((0, 2, 4), 4), ((0, 3, 4), 4), ((1, 2, 4), 4)]
+  [gate] (vi-b) non-Pauli witnesses (order-1 not 0 mod 4 / order-2 or 3 nonzero): [((0, 1), 4), ((0, 3), 4), ((2, 3), 4), ((2, 4), 4), ((0, 2, 4), 4), ((0, 3, 4), 4)]
+  VERDICT: CERTIFIED
+======================================================================
+outputs_breakthrough/baselines/wjs_8.json : WJS index 8 (published d_Z=4), T^n
+  [block] (i) HX.HZ^T = 0 : True
+  [block] (ii) n=48 rank HX=8 rank HZ=38 k=2
+  [block] (iii) w_X=24 (claimed 24), w_Z=9, #X rows=8
+  [block] (iv) exhaustive: Z-logical of weight < 4: NONE ; X-logical of weight < 4: NONE
+  [block]      exact d_Z = 4
+  [block]      exact d_X = 18 (enumeration)
+  [block] (v) (S,V) indecomposable (not a direct sum): True
+  [gate] (vi-a) exact coset-constancy of phase (algebraic): True ; brute force: True
+  [gate] (vi-b) logical phase polynomial (nonzero Moebius coeffs mod 8, first 12): [((0,), 2), ((0, 1), 6), ((1,), 2)]
+  [gate] (vi-b) non-Clifford witnesses (order-1 odd / order-2 not 0 mod 4 / order-3 nonzero): [((0, 1), 6)]
+  [gate] (vi-b) non-Pauli witnesses (order-1 not 0 mod 4 / order-2 or 3 nonzero): [((0,), 2), ((1,), 2), ((0, 1), 6)]
+  VERDICT: CERTIFIED

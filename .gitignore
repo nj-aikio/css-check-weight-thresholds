@@ -1,0 +1,12 @@
+lean_proof/.lake/
+__pycache__/
+*.pyc
+*.pyo
+*.olean
+*.ilean
+*.aux
+*.log
+*.out
+*.toc
+.DS_Store
+Thumbs.db

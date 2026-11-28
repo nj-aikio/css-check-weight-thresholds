@@ -1,0 +1,162 @@
+LeanProof.Phase.CSSBridge.corrected_T_logical_eleven {n : ℕ} (C : CSS.Code n) (e : Fin n → ZMod 8)
+  (K : LeanProof.Phase.ComplexModel.Ket (Fin n) ≃ₗ[ℂ] LeanProof.Phase.ComplexModel.Ket (Fin n))
+  (clifford :
+    ∀ (p : LeanProof.LogicalRestriction.StandardPauli (Fin n)),
+      ∃ q,
+        ∀ (ψ : LeanProof.Phase.ComplexModel.Ket (Fin n)),
+          K (LeanProof.LogicalRestriction.stdAct q ψ) = LeanProof.LogicalRestriction.stdAct p (K ψ))
+  (returns :
+    ∀ (ψ : LeanProof.Phase.ComplexModel.Ket (Fin n)),
+      LeanProof.Phase.ComplexModel.css (LeanProof.Phase.CSSBridge.space C.S) (LeanProof.Phase.CSSBridge.space C.V) ψ ↔
+        LeanProof.Phase.ComplexModel.css (LeanProof.Phase.CSSBridge.space C.S) (LeanProof.Phase.CSSBridge.space C.V)
+          (K (LeanProof.Phase.ComplexModel.diagonal (LeanProof.Phase.CSSBridge.exponent e) ψ)))
+  {γ : Type} (rows : γ → CSS.Word n) (span : C.S = Submodule.span (ZMod 2) (Set.range rows))
+  (distance : CSS.ZDistanceAtLeast C 4) (weight : ∀ (i : γ), CSS.weight (rows i) ≤ 11) :
+  LeanProof.LogicalRestriction.LogicalClifford
+    (LeanProof.Phase.ComplexModel.css (LeanProof.Phase.CSSBridge.space C.S) (LeanProof.Phase.CSSBridge.space C.V))
+    LeanProof.LogicalRestriction.stdAct fun ψ =>
+    K (LeanProof.Phase.ComplexModel.diagonal (LeanProof.Phase.CSSBridge.exponent e) ψ)
+LeanProof.Phase.CSSBridge.corrected_T_eleven {n : ℕ} (C : CSS.Code n) (e : Fin n → ZMod 8)
+  (gate : LeanProof.Phase.CSSBridge.corrected C e) {γ : Type} (rows : γ → CSS.Word n)
+  (span : C.S = Submodule.span (ZMod 2) (Set.range rows)) (distance : CSS.ZDistanceAtLeast C 4)
+  (weight : ∀ (i : γ), CSS.weight (rows i) ≤ 11) :
+  ∃ f, (∀ x ∈ C.V, f x = CSS.phase e x) ∧ CSS.Clifford.TransportsPaulis f ∧ CSS.Clifford.TransportsPaulis fun x => -f x
+LeanProof.Phase.CSSBridge.corrected_CCZ_eleven {n : ℕ} (C : CSS.Code n) (J : Finset (Fin n))
+  (gate : LeanProof.Phase.CSSBridge.correctedCCZ C J) {γ : Type} (rows : γ → CSS.Word n)
+  (span : C.S = Submodule.span (ZMod 2) (Set.range rows)) (distance : CSS.ZDistanceAtLeast C 4)
+  (weight : ∀ (i : γ), CSS.weight (rows i) ≤ 11)
+  (ψ : LeanProof.Phase.ComplexModel.Ket (LeanProof.Phase.CSSBridge.Sites n))
+  (hψ :
+    LeanProof.Phase.ComplexModel.css (LeanProof.Phase.CSSBridge.threeSpace C.S)
+      (LeanProof.Phase.CSSBridge.threeSpace C.V) ψ) :
+  LeanProof.Phase.ComplexModel.diagonal (LeanProof.Phase.cczPhase (LeanProof.Phase.CSSBridge.alignedTriples J)) ψ = ψ
+LeanProof.Phase.CSSBridge.corrected_CCZ_logical_eleven {n : ℕ} (C : CSS.Code n) (J : Finset (Fin n))
+  (K :
+    LeanProof.Phase.ComplexModel.Ket (LeanProof.Phase.CSSBridge.Sites n) ≃ₗ[ℂ]
+      LeanProof.Phase.ComplexModel.Ket (LeanProof.Phase.CSSBridge.Sites n))
+  (clifford :
+    ∀ (p : LeanProof.LogicalRestriction.StandardPauli (LeanProof.Phase.CSSBridge.Sites n)),
+      ∃ q,
+        ∀ (ψ : LeanProof.Phase.ComplexModel.Ket (LeanProof.Phase.CSSBridge.Sites n)),
+          K (LeanProof.LogicalRestriction.stdAct q ψ) = LeanProof.LogicalRestriction.stdAct p (K ψ))
+  (returns :
+    ∀ (ψ : LeanProof.Phase.ComplexModel.Ket (LeanProof.Phase.CSSBridge.Sites n)),
+      LeanProof.Phase.ComplexModel.css (LeanProof.Phase.CSSBridge.threeSpace C.S)
+          (LeanProof.Phase.CSSBridge.threeSpace C.V) ψ ↔
+        LeanProof.Phase.ComplexModel.css (LeanProof.Phase.CSSBridge.threeSpace C.S)
+          (LeanProof.Phase.CSSBridge.threeSpace C.V)
+          (K
+            (LeanProof.Phase.ComplexModel.diagonal
+              (LeanProof.Phase.cczPhase (LeanProof.Phase.CSSBridge.alignedTriples J)) ψ)))
+  {γ : Type} (rows : γ → CSS.Word n) (span : C.S = Submodule.span (ZMod 2) (Set.range rows))
+  (distance : CSS.ZDistanceAtLeast C 4) (weight : ∀ (i : γ), CSS.weight (rows i) ≤ 11) :
+  LeanProof.LogicalRestriction.LogicalClifford
+    (LeanProof.Phase.ComplexModel.css (LeanProof.Phase.CSSBridge.threeSpace C.S)
+      (LeanProof.Phase.CSSBridge.threeSpace C.V))
+    LeanProof.LogicalRestriction.stdAct fun ψ =>
+    K (LeanProof.Phase.ComplexModel.diagonal (LeanProof.Phase.cczPhase (LeanProof.Phase.CSSBridge.alignedTriples J)) ψ)
+LeanProof.MatchedPhysical.matched_CCZ_identity {na ra t nb rb nc rc : ℕ} (A : LeanProof.MatchedPhysical.Block na ra t)
+  (B : LeanProof.MatchedPhysical.Block nb rb t) (C : LeanProof.MatchedPhysical.Block nc rc t)
+  (gate : LeanProof.Phase.CSSBridge.correctedMatch A.code B.code C.code ⇑A.pick ⇑B.pick ⇑C.pick)
+  (ψ : LeanProof.Phase.ComplexModel.Ket (LeanProof.Phase.CSSBridge.MatchedSites na nb nc))
+  (hψ :
+    LeanProof.Phase.ComplexModel.css (LeanProof.Phase.CSSBridge.matchedS A.code B.code C.code)
+      (LeanProof.Phase.CSSBridge.matchedV A.code B.code C.code) ψ) :
+  LeanProof.Phase.ComplexModel.diagonal
+      (LeanProof.Phase.cczPhase (LeanProof.Phase.CSSBridge.matchedTriples ⇑A.pick ⇑B.pick ⇑C.pick)) ψ =
+    ψ
+LeanProof.MatchedPhysical.matched_corrected_action {na ra t nb rb nc rc : ℕ}
+  (A : LeanProof.MatchedPhysical.Block na ra t) (B : LeanProof.MatchedPhysical.Block nb rb t)
+  (C : LeanProof.MatchedPhysical.Block nc rc t)
+  (gate : LeanProof.Phase.CSSBridge.correctedMatch A.code B.code C.code ⇑A.pick ⇑B.pick ⇑C.pick)
+  (K :
+    LeanProof.Phase.ComplexModel.Ket (LeanProof.Phase.CSSBridge.MatchedSites na nb nc) →
+      LeanProof.Phase.ComplexModel.Ket (LeanProof.Phase.CSSBridge.MatchedSites na nb nc))
+  (ψ : LeanProof.Phase.ComplexModel.Ket (LeanProof.Phase.CSSBridge.MatchedSites na nb nc))
+  (hψ :
+    LeanProof.Phase.ComplexModel.css (LeanProof.Phase.CSSBridge.matchedS A.code B.code C.code)
+      (LeanProof.Phase.CSSBridge.matchedV A.code B.code C.code) ψ) :
+  K
+      (LeanProof.Phase.ComplexModel.diagonal
+        (LeanProof.Phase.cczPhase (LeanProof.Phase.CSSBridge.matchedTriples ⇑A.pick ⇑B.pick ⇑C.pick)) ψ) =
+    K ψ
+LeanProof.Phase.CSSBridge.uniform_T_sixteen {n : ℕ} {γ : Type} (C : CSS.Code n) (row : γ → CSS.Word n)
+  (spans : C.S = Submodule.span (ZMod 2) (Set.range row)) (distance : CSS.ZDistanceAtLeast C 4)
+  (gate : LeanProof.Phase.CSSBridge.exactPhase C fun x => 1)
+  (nonClifford : ¬CSS.Logical.isLogicalClifford C (CSS.phase fun x => 1)) : ∃ i, 16 ≤ CSS.weight (row i)
+LeanProof.Phase.CSSBridge.uniform_T_logical_sixteen {n : ℕ} (C : CSS.Code n) {γ : Type} (rows : γ → CSS.Word n)
+  (span : C.S = Submodule.span (ZMod 2) (Set.range rows)) (distance : CSS.ZDistanceAtLeast C 4)
+  (exactGate : LeanProof.Phase.CSSBridge.exactPhase C fun x => 1)
+  (nonClifford :
+    ¬LeanProof.LogicalRestriction.LogicalClifford
+        (LeanProof.Phase.ComplexModel.css (LeanProof.Phase.CSSBridge.space C.S) (LeanProof.Phase.CSSBridge.space C.V))
+        LeanProof.LogicalRestriction.stdAct
+        (LeanProof.Phase.ComplexModel.diagonal (LeanProof.Phase.CSSBridge.exponent fun x => 1))) :
+  ∃ i, 16 ≤ CSS.weight (rows i)
+LeanProof.Classification.projective_octad_classification {ι : Type} (xs : List ι) (nd : xs.Nodup)
+  (all : ∀ (x : ι), x ∈ xs) (S : LeanProof.Phase.BinarySpace ι) (projective : LeanProof.Classification.Projective S)
+  (indec : LeanProof.Classification.Indecomposable S) (te : LeanProof.GeometryOverlap.TriplyEven xs S)
+  (generated : LeanProof.Classification.OctadGenerated xs S) :
+  ∃ lab, LeanProof.Classification.simplexModel S lab ∨ LeanProof.Classification.affineModel S lab
+LeanProof.Geometry.rm_duality {n d e : ℕ} (f : LeanProof.Geometry.Word n) (hd : d + e = n + 1) :
+  LeanProof.Geometry.Dual d f ↔ LeanProof.Geometry.RM n e f
+LeanProof.DegreeBound.degree_bound {n : ℕ} (P : List (LeanProof.Geometry.Cube n)) (unique : P.Nodup)
+  (divisible : ∀ (a : LeanProof.Geometry.Cube n), LeanProof.Phase.weight (LeanProof.Geometry.linear n a) P % 8 = 0) :
+  LeanProof.Geometry.RM n (n - 3) (LeanProof.DegreeBound.corrected P)
+Aligned.css_aligned_eleven {γ : Type} {n : ℕ} (C : CSS.Code n) (row : γ → CSS.Word n)
+  (span : C.S = Submodule.span (ZMod 2) (Set.range row)) (active : Finset (Fin n)) (distance : CSS.ZDistanceAtLeast C 4)
+  (weight : ∀ (i : γ), CSS.weight (row i) ≤ 11)
+  (derivative : ∀ (i : γ), ∀ y ∈ C.V, ∀ z ∈ C.V, ∑ j ∈ active, row i j * y j * z j = 0) (x y z : CSS.Word n)
+  (hx : x ∈ C.V) (hy : y ∈ C.V) (hz : z ∈ C.V) : ∑ j ∈ active, x j * y j * z j = 0
+Aligned.Folding.physical_reduced_octad.{u_1, u_2} {γ : Type u_1} {ι : Type u_2} (active : Finset ι)
+  (row : γ → ι → Aligned.F) (w : ∀ (i : γ), {j ∈ active | row i j = 1}.card ≤ 11)
+  (deriv : ∀ (i j k : γ), ∑ a ∈ active, row i a * row j a * row k a = 0) (i : γ) :
+  have P := {p ∈ Aligned.reducedColumns active (Aligned.column row) | p i = 1};
+  P = ∅ ∨ P.card = 8 ∧ ∀ p ∈ P, ∀ q ∈ P, ∀ r ∈ P, r + (p + q) ∈ P
+CSS.Chart.reduced_row_flat.{u_1, u_2} {ι : Type u_1} {γ : Type u_2} (active : Finset ι) (row : γ → ι → CSS.Chart.F)
+  (i : γ) (w : {j ∈ active | row i j = 1}.card ≤ 11)
+  (hd : ∀ (a b c : γ), ∑ j ∈ active, row a j * row b j * row c j = 0) :
+  have P := {p ∈ Aligned.reducedColumns active (Aligned.column row) | p i = 1};
+  P = ∅ ∨ CSS.Chart.IsThreeFlat P
+LeanProof.MatchedCube.cap_octad_is_RM13 (B : Submodule LeanProof.MatchedRanks.F (LeanProof.MatchedRanks.Word 8))
+  (cap : LeanProof.MatchedRanks.Cap B) (rankB : Module.finrank LeanProof.MatchedRanks.F ↥B = 4) :
+  ∃ K,
+    Module.finrank LeanProof.MatchedRanks.F ↥K = 3 ∧
+      ∃ e, ∀ (x : LeanProof.MatchedRanks.Word 8), x ∈ B ↔ ∃ c k, ∀ (i : Fin 8), x i = c + (e i) k
+LeanProof.Phase.LevelTwo.exact_S_five {n : ℕ} (C : CSS.Code n) (e : Fin n → ZMod 4)
+  (gate : LeanProof.Phase.LevelTwo.ExactPowers C e) {γ : Type} (row : γ → CSS.Word n)
+  (span : C.S = Submodule.span (ZMod 2) (Set.range row)) (distance : CSS.ZDistanceAtLeast C 4)
+  (weight : ∀ (i : γ), CSS.weight (row i) ≤ 5) :
+  ∃ p,
+    p.shift = LeanProof.Phase.zero ∧
+      ∀ (ψ : LeanProof.Phase.ComplexModel.Ket (Fin n)),
+        LeanProof.Phase.ComplexModel.css (LeanProof.Phase.CSSBridge.space C.S) (LeanProof.Phase.CSSBridge.space C.V) ψ →
+          LeanProof.Phase.ComplexModel.diagonal (LeanProof.Phase.CSSBridge.exponent (LeanProof.Phase.LevelTwo.powers e))
+              ψ =
+            LeanProof.Phase.ComplexModel.pauli p ψ
+LeanProof.Phase.LevelTwo.exact_CZ_five {n : ℕ} (C : CSS.Code n) (J : Finset (Fin n))
+  (gate : LeanProof.Phase.LevelTwo.ExactCZ C J) {γ : Type} (row : γ → CSS.Word n)
+  (span : C.S = Submodule.span (ZMod 2) (Set.range row)) (distance : CSS.ZDistanceAtLeast C 4)
+  (weight : ∀ (i : γ), CSS.weight (row i) ≤ 5)
+  (ψ : LeanProof.Phase.ComplexModel.Ket (LeanProof.Phase.LevelTwo.TwoSites n))
+  (hψ :
+    LeanProof.Phase.ComplexModel.css (LeanProof.Phase.LevelTwo.twoSpace C.S) (LeanProof.Phase.LevelTwo.twoSpace C.V)
+      ψ) :
+  LeanProof.Phase.ComplexModel.diagonal (fun x => ↑(LeanProof.Phase.LevelTwo.cz J x).val) ψ = ψ
+LeanProof.Phase.LevelTwo.uniform_S_eight {n : ℕ} {γ : Type} (C : CSS.Code n) (row : γ → CSS.Word n)
+  (span : C.S = Submodule.span (ZMod 2) (Set.range row)) (distance : CSS.ZDistanceAtLeast C 4)
+  (gate : LeanProof.Phase.LevelTwo.ExactPowers C fun x => 1)
+  (nonPauli : ¬CSS.Logical.isLogicalPauli C (CSS.phase (LeanProof.Phase.LevelTwo.powers fun x => 1))) :
+  ∃ i, 8 ≤ CSS.weight (row i)
+LeanProof.Twelve.twelve_point_support :
+  LeanProof.Geometry.weight LeanProof.Twelve.indicator = 12 ∧
+    LeanProof.Geometry.Dual 3 LeanProof.Twelve.indicator ∧
+      ∃ p q r,
+        LeanProof.Twelve.indicator p = true ∧
+          LeanProof.Twelve.indicator q = true ∧
+            LeanProof.Twelve.indicator r = true ∧
+              LeanProof.Twelve.indicator
+                  (LeanProof.GeometrySeedSpace.pointAdd 5 (LeanProof.GeometrySeedSpace.pointAdd 5 p q) r) =
+                false
+LeanProof.Counterexample.corrected_nonidentity :
+  ∃ ψ, LeanProof.Counterexample.Codespace ψ ∧ LeanProof.Counterexample.corrected [] ψ ≠ ψ

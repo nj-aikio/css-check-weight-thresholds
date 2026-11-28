@@ -1,0 +1,31 @@
+======================================================================
+outputs_breakthrough/witness_cubic_L4_w12_ccz.json : cubic L=4 3D toric codes with edge copies, matched CCZ from CP-SAT path set (w_X=12)
+  [block0] (i) HX.HZ^T = 0 : True
+  [block0] (ii) n=384 rank HX=63 rank HZ=318 k=3
+  [block0] (iii) w_X=12 (claimed None), w_Z=4, #X rows=64
+  [block0] (iv) exhaustive: Z-logical of weight < 4: NONE ; X-logical of weight < 4: NONE
+  [block0]      exact d_Z = 4
+  [block0]      d_X >= 5 (exhaustive)
+  [block0] (v) (S,V) indecomposable (not a direct sum): True
+  [block1] (i) HX.HZ^T = 0 : True
+  [block1] (ii) n=384 rank HX=63 rank HZ=318 k=3
+  [block1] (iii) w_X=12 (claimed None), w_Z=4, #X rows=64
+  [block1] (iv) exhaustive: Z-logical of weight < 4: NONE ; X-logical of weight < 4: NONE
+  [block1]      exact d_Z = 4
+  [block1]      d_X >= 5 (exhaustive)
+  [block1] (v) (S,V) indecomposable (not a direct sum): True
+  [block2] (i) HX.HZ^T = 0 : True
+  [block2] (ii) n=384 rank HX=63 rank HZ=318 k=3
+  [block2] (iii) w_X=12 (claimed None), w_Z=4, #X rows=64
+  [block2] (iv) exhaustive: Z-logical of weight < 4: NONE ; X-logical of weight < 4: NONE
+  [block2]      exact d_Z = 4
+  [block2]      d_X >= 5 (exhaustive)
+  [block2] (v) (S,V) indecomposable (not a direct sum): True
+  [ccz] (iii) max w_X over blocks = 12 (claimed 12)
+  [ccz] (vi-a) exact preservation (trilinear form vanishes on S x V x V and cyclic): True
+  [ccz] (vi-b) logical CCZ terms (i,j,l) with tau(L0_i,L1_j,L2_l)=1: 6, first [(0, 1, 2), (0, 2, 1), (1, 0, 2), (1, 2, 0), (2, 0, 1), (2, 1, 0)]
+  VERDICT: CERTIFIED
+
+real	1m25.522s
+user	1m24.082s
+sys	0m0.108s

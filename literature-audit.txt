@@ -1,0 +1,113 @@
+Check-weight thresholds for transversal diagonal gates in CSS codes
+Literature audit, 28 November 2026
+
+The comparison asks whether a source proves one of the numerical bounds under
+the same circuit and distance hypotheses, or supplies a finite binary matrix
+attaining generating weight twelve. The following works establish important
+parts of the proof method. No identical numerical threshold or qualifying
+weight-twelve matrix was identified in this review. Priority remains open.
+
+Rengaswamy, Calderbank, Newman and Pfister
+Theorems 2 and 6 give support constraints for an exactly code-preserving T
+and signed patterns. Corollary 7 gives a self-dual subcode on a restricted
+X check. Example 4 explicitly identifies RM(1,3) on eight sites. The X space
+RM(1,6) of their 64-qubit distance-four example has minimum nonzero weight 32.
+https://arxiv.org/pdf/1910.09333
+
+Haah and Hastings
+Sections 2.2 and 2.3 give generalized triorthogonality for logical CCZ and
+Clifford corrections to transversal T. The generators in Eq. (4.13) of the
+512-qubit distance-eight example lie in RM(3,9), of minimum weight 64.
+https://arxiv.org/pdf/1709.02832
+
+Burton and Browne
+Theorem 15 proves a Clifford obstruction for hypergraph products supported
+in the vertical sector with robust factors. Its hypotheses concern the
+product structure and correctable intersections of logical supports.
+https://discovery.ucl.ac.uk/id/eprint/10140865/1/Limitations_on_Transversal_Gates_for_Hypergraph_Product_Codes.pdf
+
+Zhu and coauthors
+Zhu's first paper uses incident-face triples in Lemma 3 and Eq. (54).
+Theorem 5 concerns constant depth on identical copies. Section I.1 and
+Eq. (30) of the second paper allow physical gates sharing a qubit. With
+Sikander, Portnoy, Cross and Brown, the signed transversal T construction
+on a bipartite 3D color code does fit the one-block circuit model. Its
+topological construction alone gives no finite matrix certifying the
+specific distance and generating weight requested here.
+https://arxiv.org/html/2501.19375v3#S2.SS3
+https://arxiv.org/html/2507.15056v1#S1.SS1
+https://arxiv.org/html/2310.16982v3
+
+Breuckmann and Burton
+Theorems 6 and 7 construct fold-transversal Clifford gates from CSS
+dualities. The phase circuit includes paired-qubit CZ gates. Section 3
+analyzes the distance-three Bring code.
+https://arxiv.org/pdf/2202.06647
+
+Campbell and Howard
+Definition 4 of Section II.B allows a physical Clifford after uniform T.
+Lemma 1 gives a sufficient mod-eight coset-weight congruence and constructs
+the diagonal correction. Theorem 4 relates code distance to output error.
+These results anticipate the correction model and phase-polynomial method.
+https://arxiv.org/pdf/1606.01904
+
+Nezami and Haah
+Sections II–IV classify small triorthogonal codes using unital spaces and
+Reed–Muller indicators (Lemma 5). Table II and Section VI report maximum
+Z-distance three in their n+k <= 38 range. Section V distinguishes signed
+level-three divisibility from triorthogonality. A later catalog correction
+affects the list of parent spaces, as described below.
+https://arxiv.org/pdf/2107.09684
+
+Golowich and Lin
+Definition 3.43 and Lemma 3.42 formulate depth-one gates using subrank on
+specified cohomology subspaces. Lemma 3.45 uses repetition to obtain disjoint
+physical triples. In that step repeated coordinates have equal X-check
+columns when the repetition factor exceeds one. Remark 6.3 identifies the
+blocks up to coordinate permutations. Corollary 6.2 includes the binary
+alphabet and a polylogarithmic stabilizer-weight bound. The construction
+does not give the finite generating-weight and alignment certificate needed
+for this search.
+https://arxiv.org/html/2410.14662v1
+
+Wills, Jain and Singh
+The supplement's “The resulting space catalogues” reports two omitted
+dimension-ten parents at length 36 in the earlier Nezami–Haah list and a
+corrected total of 40 parents through length 38. The newer classification
+extends through length 54. Its 74 published Pareto representatives optimize
+length and space footprint at given output and distance. The release replay
+independently computes the exact Z-distance and optimal maximum generating
+weight of the seven representatives published with d_Z >= 4. Their optimal
+weights are 26, 24, 26, 24, 24, 24 and 24 in catalog index order.
+https://arxiv.org/pdf/2609.30860
+https://doi.org/10.6084/m9.figshare.33717319
+
+Additional literature comparisons
+
+Jain and Albert, Section II, Eq. (26), display a [[49,1,5]] construction
+with an X row of weight 17+15=32. Section III discusses generator-weight
+growth and reduction. Finding this row excludes the displayed presentation
+as a weight-twelve certificate. Other generating sets require a separate
+calculation.
+https://arxiv.org/html/2408.12752#S2
+
+Golowich and Guruswami, Theorems 1.1 and 7.2, construct disjoint physical
+CCZ triples with a binary alphabet reduction. Their sublinear-weight
+measurement bound concerns subsystem checks, including noncommuting checks.
+It supplies no weight-twelve CSS stabilizer presentation.
+https://arxiv.org/html/2510.06798
+
+Golowich, Tamo and Zhu, Theorem 1.1 and Corollary 5.1, give depth-one
+gates at constant stabilizer weight and include the binary alphabet. The
+asymptotic bound supplies no numerical weight-twelve matrix with the
+required alignment. This is a three-author paper.
+https://arxiv.org/html/2609.27801
+
+Vasmer and Browne construct a physical CCZ transversal across three
+different 3D surface codes. Two blocks have weight-twelve bulk checks.
+Section 6 of the manuscript discusses the distinct-block hypothesis.
+https://arxiv.org/abs/1801.04255
+
+Bravyi and Kitaev, p. 10 of the preprint, use punctured four-variable
+binary linear truth tables in the fifteen-qubit distillation code.
+https://arxiv.org/pdf/quant-ph/0403025

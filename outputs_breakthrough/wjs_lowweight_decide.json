@@ -1,0 +1,17 @@
+{
+ "counts": {
+  "(12, 'V=S forced by d_Z')": 6,
+  "(12, 'S empty')": 65,
+  "(12, 'no T-power pattern (exact)')": 3,
+  "(13, 'V=S forced by d_Z')": 6,
+  "(13, 'S empty')": 65,
+  "(13, 'no T-power pattern (exact)')": 3,
+  "(14, 'V=S forced by d_Z')": 6,
+  "(14, 'S empty')": 64,
+  "(14, 'no T-power pattern (exact)')": 4,
+  "(15, 'V=S forced by d_Z')": 6,
+  "(15, 'S empty')": 64,
+  "(15, 'no T-power pattern (exact)')": 4
+ },
+ "found": []
+}

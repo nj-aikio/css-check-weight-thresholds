@@ -1,0 +1,23 @@
+[
+ {
+  "name": "join C4*C6 (all vertex stars)",
+  "n": 24,
+  "wX": 12,
+  "status": "INFEASIBLE",
+  "time": 126.4
+ },
+ {
+  "name": "join C6*C6 (all vertex stars)",
+  "n": 36,
+  "wX": 12,
+  "status": "UNKNOWN",
+  "time": 1500.1
+ },
+ {
+  "name": "join C4*C4 (all vertex stars)",
+  "n": 16,
+  "wX": 8,
+  "status": "INFEASIBLE",
+  "time": 40.2
+ }
+]

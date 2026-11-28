@@ -1,0 +1,58 @@
+[
+ {
+  "name": "prism666 L3 T2 path",
+  "n": 36,
+  "wX": 12,
+  "status": "UNKNOWN",
+  "W": 18,
+  "time": 120.0
+ },
+ {
+  "name": "prism666 L3 T3 path",
+  "n": 54,
+  "wX": 12,
+  "status": "INFEASIBLE",
+  "W": 18,
+  "time": 0.1
+ },
+ {
+  "name": "prism666 L3 T3 cyc",
+  "n": 54,
+  "wX": 12,
+  "status": "INFEASIBLE",
+  "W": 18,
+  "time": 0.0
+ },
+ {
+  "name": "prism666 L3 T4 cyc",
+  "n": 72,
+  "wX": 12,
+  "status": "INFEASIBLE",
+  "W": 0,
+  "time": 0.3
+ },
+ {
+  "name": "prism666 L3 T4 path",
+  "n": 72,
+  "wX": 12,
+  "status": "INFEASIBLE",
+  "W": 0,
+  "time": 0.2
+ },
+ {
+  "name": "join C4*C6",
+  "n": 24,
+  "wX": 12,
+  "status": "UNKNOWN",
+  "W": 0,
+  "time": 120.0
+ },
+ {
+  "name": "join C6*C6",
+  "n": 36,
+  "wX": 12,
+  "status": "UNKNOWN",
+  "W": 0,
+  "time": 120.0
+ }
+]

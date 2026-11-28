@@ -1,0 +1,171 @@
++ lake env lean --version
+Lean (version 4.28.0, x86_64-w64-windows-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
++ lake build
+Build completed successfully (2190 jobs).
++ lake env lean -DwarningAsError=true Audit.lean
+REPLAY_MODULE LeanProof.Geometry
+REPLAY_MODULE LeanProof.Phase
+REPLAY_MODULE LeanProof.GeometryOverlap
+REPLAY_MODULE LeanProof.GeometryTransport
+REPLAY_MODULE LeanProof.SelectRows
+REPLAY_MODULE LeanProof.OctadSeed
+REPLAY_MODULE LeanProof.SeedConstruction
+REPLAY_MODULE LeanProof.GeometrySeedTrace
+REPLAY_MODULE LeanProof.GeometrySeedSpace
+REPLAY_MODULE LeanProof.Components
+REPLAY_MODULE LeanProof.PhysicalComponents
+REPLAY_MODULE LeanProof.Gluing
+REPLAY_MODULE LeanProof.PhysicalSeed
+REPLAY_MODULE LeanProof.Classification
+REPLAY_MODULE LeanProof.Counterexample
+REPLAY_MODULE LeanProof.DegreeBound
+REPLAY_MODULE LeanProof.CSS
+REPLAY_MODULE LeanProof.ColumnReduction
+REPLAY_MODULE LeanProof.Folding
+REPLAY_MODULE LeanProof.Divisible
+REPLAY_MODULE LeanProof.GeometryCSS
+REPLAY_MODULE LeanProof.Honeycomb
+REPLAY_MODULE LeanProof.PhasePauli
+REPLAY_MODULE LeanProof.PhaseComplex
+REPLAY_MODULE LeanProof.Clifford
+REPLAY_MODULE LeanProof.PhaseCSS
+REPLAY_MODULE LeanProof.ComplexDiagonal
+REPLAY_MODULE LeanProof.LevelTwo
+REPLAY_MODULE LeanProof.ReducedBridge
+REPLAY_MODULE LeanProof.ReducedPair
+REPLAY_MODULE LeanProof.MomentWeights
+REPLAY_MODULE LeanProof.Divisibility
+REPLAY_MODULE LeanProof.ReducedWeights
+REPLAY_MODULE LeanProof.ReducedTwo
+REPLAY_MODULE LeanProof.ChartPinning
+REPLAY_MODULE LeanProof.Aligned
+REPLAY_MODULE LeanProof.ComponentPinning
+REPLAY_MODULE LeanProof.TetradSeed
+REPLAY_MODULE LeanProof.TetradComponents
+REPLAY_MODULE LeanProof.TetradPinning
+REPLAY_MODULE LeanProof.AlignedFive
+REPLAY_MODULE LeanProof.LevelTwoFive
+REPLAY_MODULE LeanProof.AlignedEleven
+REPLAY_MODULE LeanProof.PhaseCCZ
+REPLAY_MODULE LeanProof.PhysicalEleven
+REPLAY_MODULE LeanProof.ComplexExtension
+REPLAY_MODULE LeanProof.ConventionalClifford
+REPLAY_MODULE LeanProof.LogicalRestriction
+REPLAY_MODULE LeanProof.LogicalClifford
+REPLAY_MODULE LeanProof.Uniform
+REPLAY_MODULE LeanProof.LogicalEleven
+REPLAY_MODULE LeanProof.Bilinear
+REPLAY_MODULE LeanProof.Matching
+REPLAY_MODULE LeanProof.MatchingRank
+REPLAY_MODULE LeanProof.MatchedCube
+REPLAY_MODULE LeanProof.MatchingBounce
+REPLAY_MODULE LeanProof.MatchedSupports
+REPLAY_MODULE LeanProof.MatchedPhysical
+REPLAY_MODULE LeanProof.MatchingConclusion
+REPLAY_MODULE LeanProof.PhaseMatched
+REPLAY_MODULE LeanProof.MatchedTheorem
+REPLAY_MODULE LeanProof.FiniteChart
+REPLAY_MODULE LeanProof.MomentChart
+REPLAY_MODULE LeanProof.ChartCube
+REPLAY_MODULE LeanProof.OriginalFlat
+REPLAY_MODULE LeanProof.Quadratic
+REPLAY_MODULE LeanProof.Twelve
+REPLAY_MODULE LeanProof.UniformEight
+REPLAY_MODULE LeanProof.UniformSixteen
+REPLAY_MODULE LeanProof
+Project safe kernel declarations 1943, theorems 1197, axioms [propext, Quot.sound, Classical.choice]
+Fresh Lean kernel checked 28566 transitive declarations.
+'LeanProof.Counterexample.corrected_nonidentity' depends on axioms: [propext, Quot.sound]
+'Aligned.css_aligned_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanProof.Phase.CSSBridge.corrected_T_logical_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanProof.Phase.CSSBridge.corrected_CCZ_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanProof.Phase.CSSBridge.corrected_CCZ_logical_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanProof.MatchedPhysical.matched_CCZ_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanProof.MatchedPhysical.matched_corrected_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanProof.Phase.CSSBridge.uniform_T_sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanProof.Phase.CSSBridge.uniform_T_logical_sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanProof.Phase.LevelTwo.exact_S_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanProof.Phase.LevelTwo.exact_CZ_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanProof.Classification.projective_octad_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanProof.Geometry.rm_duality' depends on axioms: [propext, Quot.sound]
+'LeanProof.Matching.local_rank_squeeze' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanProof.Matching.rm13_self_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanProof.Phase.ComplexModel.corrected_T_triple_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanProof.Phase.ComplexModel.corrected_CCZ_triple_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanProof.Phase.ComplexModel.uniform_divisibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanProof.Quadratic.diagonal_clifford_form' depends on axioms: [propext, Quot.sound]
+'LeanProof.Phase.LevelTwo.exact_S_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanProof.Phase.LevelTwo.exact_CZ_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanProof.Phase.LevelTwo.uniform_S_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanProof.DegreeBound.degree_bound' depends on axioms: [propext, Quot.sound]
+'LeanProof.Twelve.twelve_point_support' depends on axioms: [propext, Quot.sound]
+'LeanProof.Honeycomb.distance_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanProof.Honeycomb.distance_upper' depends on axioms: [propext, Quot.sound]
+'LeanProof.Honeycomb.phase_on_cosets' depends on axioms: [propext, Quot.sound]
+'LeanProof.Honeycomb.phase_not_additive_on_normalizers' depends on axioms: [propext, Quot.sound]
++ python -B -X utf8 witness_search\screen_wjs.py
+source SHA256 2a6855bc82ff67c5c7f5d9730abf9d32ea1a28ee1f126a627e5d85d0bafa670f
+index,n,k,r,dZ,optimal_max_row_weight,basis_weights 1 52 1 9 4 26 [16, 16, 16, 16, 16, 16, 16, 20, 26]
+index,n,k,r,dZ,optimal_max_row_weight,basis_weights 2 48 1 10 4 24 [8, 8, 8, 16, 16, 16, 16, 16, 16, 24]
+index,n,k,r,dZ,optimal_max_row_weight,basis_weights 3 53 1 10 5 26 [16, 16, 16, 16, 16, 16, 20, 20, 20, 26]
+index,n,k,r,dZ,optimal_max_row_weight,basis_weights 4 49 1 11 5 24 [8, 8, 8, 8, 16, 16, 16, 16, 16, 16, 24]
+index,n,k,r,dZ,optimal_max_row_weight,basis_weights 8 48 2 8 4 24 [16, 16, 16, 16, 16, 16, 24, 24]
+index,n,k,r,dZ,optimal_max_row_weight,basis_weights 17 48 3 7 4 24 [16, 16, 16, 24, 24, 24, 24]
+index,n,k,r,dZ,optimal_max_row_weight,basis_weights 47 48 5 7 4 24 [16, 16, 16, 24, 24, 24, 24]
++ python -B -X utf8 witness_search\test_sparse_spaces.py
+WJS weight-at-most-12 spans {'distance alone forces V = S': 71, 'trilinear form zero over all possible normalizers': 3}
+Cyclic-join tests {'trilinear form zero over all possible normalizers': 3, 'distance alone forces V = S': 3}
+Published index 1: n=52, k=1, independently verified d_Z=4
+Published index 2: n=48, k=1, independently verified d_Z=4
+Published index 3: n=53, k=1, independently verified d_Z=5
+Published index 4: n=49, k=1, independently verified d_Z=5
+Published index 8: n=48, k=2, independently verified d_Z=4
+Published index 17: n=48, k=3, independently verified d_Z=4
+Published index 47: n=48, k=5, independently verified d_Z=4
++ python -B -X utf8 replay_data\finite_replay.py
+Exact finite calculations accompanying the manuscript
+python 3.12.10
+[PASS] F1 frozen verifier SHA-256 unchanged -- fdba51ec153e1eb9
+[PASS] W1 CSS commutation
+[PASS] W2 parameters n=90, k=3 -- rank HX=24, rank HZ=63
+[PASS] W3 max X-check weight 8
+[PASS] W4 Tanner graph splits into three 30-qubit components
+[PASS] W5 exact d_X per component by enumeration of ker HZ (dim 9 each) -- [14, 14, 14]
+[PASS] W6 no Z logical of weight <= 2 (exhaustive, 4095 vectors)
+[PASS] W7 weight-3 Z logical witness
+[PASS] W8 frozen exact gate routine: three independent logical CCZ
+     note: d_X=14 and d_Z=3; the d_Z value equals that of [[15,1,3]] and the code is a direct sum
+[PASS] B1 [[15,1,3]] baseline: d_X=7, d_Z=3, max X weight 8, logical T (exact)
+     This baseline has Z distance three.
+[PASS] L0 products of two affine functions on AG(4,2) span RM(2,4) (dim 11)
+[PASS] L1 self-orthogonal point sets of AG(4,2): sizes exactly {0:1, 8:30, 16:1}, all 8-sets are 3-flats -- {0: 1, 8: 30, 16: 1}
+     with 2(r+1) <= t this covers every t <= 11 (r <= 4): reduced X rows of weight <= 11 are 3-flats
+[PASS] L1b t=12 non-flat configuration in AG(5,2): supp(x1x2+x3x4), affine dim 5, self-orthogonal
+[PASS] L2 level 2: point sets of size < 6 orthogonal to affine functions are 2-flats -- {0: 1, 4: 140}
+[PASS] L2b level 2: first non-flat size is 6 (supp(x1x2+x3x4) in AG(4,2))
+[PASS] L3 largest sum-free subset of F2^r \ 0 has 2^(r-1) points, r=1..4 -- {1: 1, 2: 2, 3: 4, 4: 8}
+[PASS] L3b the 8-point sum-free sets in F2^4 are the 15 affine hyperplanes avoiding 0
+[PASS] L4 permuted rank count allows t in {8,10,11,12} only (t<=12) -- [8, 10, 11, 12]
+[PASS] L4b exists [10,5,4] code with [10,5,4] dual (permuted local count is not enough at t=10) -- A rows=[11, 14, 21, 19, 28]
+[PASS] L5 RM(m-1,m+1)^perp = RM(1,m+1) for m=2,3,4
+[PASS] L6 triangle-free graphs on s+1<=5 vertices have floor((s+1)^2/4) < 2s edges
+[PASS] K1 dimension 4: only the 15-point simplex code
+[PASS] K2 dimension 5 (via degree lemma): only the 31 affine hyperplanes avoiding 0, i.e. RM(1,4) -- 31 solutions of sizes [16]
+[PASS] K3 dimension 6 (via degree lemma, 2^22 candidates): no projective triply-even code spanned by octads -- 83455 triply-even candidates tested
+[PASS] S1 6.6.6 colour code on the 3x3 torus: [[18,4,4]], X checks weight 6, d_X=d_Z=4 (exact)
+[PASS] S2 signed transversal S preserves the code exactly and acts as a non-Pauli logical Clifford -- logical terms [((7,), 2), ((7, 9), 2), ((7, 10), 2), ((8,), 2), ((8, 9), 2)]
+     level-two example: w_X = 6, d_Z = 4, non-Pauli logical gate
+[PASS] S3 Steane [[7,1,3]]: w_X=4<6 but d_Z=3, transversal S is non-Pauli (hypothesis d_Z>=4 is needed)
+[PASS] S4 toric code L=4 (w_X=4, d_Z=4): adjacent stars overlap in 1 qubit, so S^(x)n does not preserve the code; with correction U^dagger the m=2 identity of Lemma 1 would fail
+elapsed 37.9 s
+ALL CHECKS PASSED
+PASS: delivered Lean declarations and finite calculations.
+replay_all.py exit code = 0
+
+Independent finite cross-checks
+The literal corrected-identity claim has a disjoint-coset counterexample.
+There is no 9-, 10-, or 11-point quadratic-moment solution on the four-cube.
+
+Independent finite checks bundled with this release
+Four-qubit code: d_Z=4, w_X=2, logical X maps the vacuum to a disjoint coset.
+Four-cube: all 65,536 supports tested against 11 moments. Weight counts: {0: 1, 8: 30, 16: 1}

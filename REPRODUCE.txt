@@ -1,0 +1,66 @@
+Check-weight thresholds for transversal diagonal gates in CSS codes
+
+Build the proof library
+
+  cd lean_proof
+  lake build
+  lake env lean -DwarningAsError=true Audit.lean
+
+Use Lean 4.28.0. The lean-toolchain file selects that release under Elan.
+The Lake manifest pins mathlib and its dependencies to exact commits. An
+initial checkout needs the packages, or a local copy of them. On a fresh
+machine, "lake exe cache get" can fetch precompiled mathlib files before
+the build. The audit reconstructs the transitive kernel dependencies of
+the project declarations in a new, initially empty kernel environment.
+The audit fails on unexpected axioms. The Python replay additionally
+checks that every shipped proof module was imported. The mathematical proof terms do
+not depend on the Python programs or the literature.
+
+Replay the proof audit and the exact finite checks from the release root
+
+  python -B replay_all.py
+
+The finite calculations require Python 3 and NumPy. To select a particular
+Lake executable, pass "--lake /absolute/path/to/lake". Each subgroup of
+checks reports its result. The original 28 checks use the unchanged,
+hash-verified verifier in replay_data. Some of these checks cover archived
+examples; the general Lean theorems rely on no numerical enumeration in
+Python. The witness_search directory contains the public data, attribution,
+and the exact scope of the additional finite search.
+
+Build the manuscript
+
+  tectonic paper.tex
+
+The release excludes downloaded packages, compiler binaries, and build caches.
+The compiled paper.pdf, TeX source, proof sources, pinned manifest, replay scripts,
+and finite data are included.
+
+Read the captured results
+
+  verification.txt              Complete release replay and axiom output
+  verification_breakthrough.txt Extended Lean build, frozen verifier, & baseline transcript
+  kernel-statements.txt         Elaborated Lean types for the principal results
+  literature-audit.txt          Source-by-source comparison and primary links
+
+The two finite counterexample cross-checks can also be repeated with
+"python -B replay_data/counterexample_probes.py". The formal proofs establish
+their conclusions independently.
+
+Run "lake env lean Statements.lean" in lean_proof to regenerate the types.
+Section 6 of paper.pdf gives the literature audit and the scope of the
+weight-twelve search. The general higher-level bound for m >= 4 remains
+partially open (local step proved in LeanProof/LowWeight.lean and
+LeanProof/LevelBridge.lean; global classification/pinning noted as an open remark).
+
+Extended verification checks
+
+  python -B replay_breakthrough.py
+
+checks the SHA-256 of the frozen certifier verify_frontier_code.py, replays its
+14 baseline checks (outputs_breakthrough/baselines), certifies the w_X = 12
+cubic-torus L = 4 CCZ witness (witness_cubic_L4_w12_ccz.json), rebuilds the
+Lean library including LeanProof/LowWeight.lean and LeanProof/LevelBridge.lean,
+and runs Audit.lean with warnings as errors. Optional CP-SAT solver sweeps
+require "pip install ortools" and are skipped cleanly when ortools is absent.
+See outputs_breakthrough/README.md for search summaries.
