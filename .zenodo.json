@@ -1,0 +1,20 @@
+{
+  "title": "Check-weight thresholds for transversal diagonal gates in CSS codes",
+  "creators": [
+    {
+      "name": "Aikio, Antton"
+    }
+  ],
+  "description": "Lean 4.28.0 machine-checked formalization (2,170 declarations, 1,356 theorems, 28,839 transitive declarations, standard axioms only), exact finite verification suite, frozen certifier, 9-page manuscript (paper.pdf), and 1-page summary (summary_1page.pdf).",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "quantum error correction",
+    "CSS codes",
+    "transversal gates",
+    "Clifford hierarchy",
+    "Lean 4",
+    "formal verification"
+  ]
+}
